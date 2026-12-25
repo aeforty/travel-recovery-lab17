@@ -23,4 +23,3 @@ public class Tour {
     public TourStatus getStatus() { return status; }
     public void setStatus(TourStatus status) { this.status = status; }
 }
-// ҚАТЕ БАҒА: барлық турға 0 тг қойылды
