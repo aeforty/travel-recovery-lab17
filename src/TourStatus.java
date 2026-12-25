@@ -1,0 +1,1 @@
+public enum TourStatus { PLANNED, ACTIVE, ARCHIVED; public boolean canTransitionTo(TourStatus next) { if (next == null) return false; if (this == PLANNED) return next == ACTIVE || next == ARCHIVED; if (this == ACTIVE) return next == ARCHIVED; return false; } }
